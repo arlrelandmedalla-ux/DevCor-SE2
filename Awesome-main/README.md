@@ -18,7 +18,7 @@ Setup & Deploy (Vercel)
    - `TO_EMAIL` (where contact emails should be delivered, default: `aweclient@gmail.com`)
    - `FROM_EMAIL` (optional; recommended a verified sender in SendGrid)
    - `GEMINI_API_KEY` (required for the Voice AI assistant; keep this server-side and never expose it in browser code)
-   - `GEMINI_MODEL` (optional; defaults to `gemini-3.8-flash`)
+   - `GEMINI_MODEL` (optional; defaults to `gemini-3.5-flash-lite`)
    - `GEMINI_TRANSLATION_MODEL` (optional; defaults to the same model as `GEMINI_MODEL` so translation uses the same project access)
    - `BLOB_READ_WRITE_TOKEN` (optional; only for Blob live sync, not needed when publishing gallery changes through Git)
 3. Push to your repository and Vercel will build and deploy automatically.

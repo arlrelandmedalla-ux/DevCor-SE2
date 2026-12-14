@@ -1,7 +1,8 @@
 {
   "scripts": {
     "build": "node scripts/vercel-build.js",
-    "dev": "npm --prefix Awesome-main run dev"
+    "dev": "npm --prefix Awesome-main run dev",
+    "test": "npm --prefix Awesome-main test"
   },
   "dependencies": {
     "@google/genai": "^3.3.0",
