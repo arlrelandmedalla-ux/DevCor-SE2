@@ -30,7 +30,7 @@ Edit application code and source assets in `Awesome-main/`. The root `public/` d
 - **AI:** The assistant and gallery-caption features call the hosted Google Gemini API. Model selection is configurable; the model itself is not stored in this repository.
 - **Email:** Contact-form submissions are sent through SendGrid.
 - **Gallery:** Source media and manifests are maintained in the application. Optional Vercel Blob integration supports live gallery publishing.
-- **Database:** This website does not currently use a database. Contact requests are delivered by email, and gallery content is maintained as repository assets/manifests (or optionally published through Vercel Blob). Database scripts are therefore not applicable to the current implementation.
+- **Database files, scripts, and related structures: Not applicable (N/A).** This website does not use a database. Contact requests are delivered by email, and gallery content is maintained as repository assets/manifests (or optionally published through Vercel Blob), so there is no database schema or migration structure for this system.
 
 ## Requirements
 
