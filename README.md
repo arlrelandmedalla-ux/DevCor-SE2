@@ -1,4 +1,6 @@
-# Awesome Accounting Services
+# DevCor-SE2
+
+System repository for the Awesome Accounting Services website.
 
 This repository contains the source code and technical resources for the Awesome Accounting Services company-profile website.
 
